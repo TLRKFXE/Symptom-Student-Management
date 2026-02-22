@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.vite/
+
+# Environment variables (may contain secrets)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor/IDE
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local tooling caches
+.eslintcache
+.stylelintcache
+coverage/
+
+# Temporary files
+*.tmp
+*.temp
